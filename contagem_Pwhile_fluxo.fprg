@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="contagem_Pwhile_fluxo"/>
+        <attribute name="authors" value="lucas.psantos97"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-01 03:26:30 "/>
+        <attribute name="created" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODdXMTEtMTsyMDI1LTA5LTAxOyIwMzoxOTo1OSAiOzM1NDc="/>
+        <attribute name="edited" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODdXMTEtMTsyMDI1LTA5LTAxOyIwMzoyNjozMCAiOzE7MzY0Mg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="contador" type="Integer" array="False" size=""/>
+            <assign variable="contador" expression="0"/>
+            <while expression="contador &lt;= 20">
+                <output expression="contador" newline="True"/>
+                <assign variable="contador" expression="contador + 2"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="contador_preencher_fluxo"/>
+        <attribute name="authors" value="lucas.psantos97"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-01 05:11:40 "/>
+        <attribute name="created" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODdXMTEtMTsyMDI1LTA5LTAxOyIwNTowMTozMCAiOzM1Mjk="/>
+        <attribute name="edited" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODdXMTEtMTsyMDI1LTA5LTAxOyIwNToxMTo0MCAiOzE7MzYzOQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="start, Vfinal, passos" type="Integer" array="False" size=""/>
+            <output expression="&quot;escreva o numero incial&quot;" newline="True"/>
+            <input variable="start"/>
+            <output expression="&quot;escreva o valor a ser alcan&#231;ado&quot;" newline="True"/>
+            <input variable="Vfinal"/>
+            <output expression="&quot;escreva o numero de pasos&quot;" newline="True"/>
+            <input variable="passos"/>
+            <do expression="start &lt;=Vfinal">
+                <output expression="start" newline="True"/>
+                <assign variable="start" expression="start+passos"/>
+            </do>
+        </body>
+    </function>
+</flowgorithm>

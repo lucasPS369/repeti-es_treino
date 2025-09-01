@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="contagem_pares-fluxo"/>
+        <attribute name="authors" value="lucas.psantos97"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-01 02:45:26 "/>
+        <attribute name="created" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODdXMTEtMTsyMDI1LTA5LTAxOyIwMjo0MTo1OSAiOzM1NDE="/>
+        <attribute name="edited" value="bHVjYXMucHNhbnRvczk3O1NBTjA2NzQzODdXMTEtMTsyMDI1LTA5LTAxOyIwMjo0NToyNiAiOzE7MzY0Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="contagem" type="Integer" array="False" size=""/>
+            <for variable="contagem" start="0" end="20" direction="inc" step="2">
+                <output expression="contagem" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
